@@ -4,13 +4,11 @@ import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { checkLogin, createSession, deleteSession, hashPassword, SESSION_DAYS } from "@/lib/auth";
 import { createUser, findLogin, getDb } from "@/lib/db";
-import { parseSignIn, parseSignUp, SESSION_COOKIE, type FormState } from "@/lib/login";
+import { parseSignIn, parseSignUp, SESSION_COOKIE, sessionCookieOptions, type FormState } from "@/lib/login";
 
 async function startSession(userId: number) {
-  // No `secure` flag on purpose: the container serves plain HTTP on localhost. Add it once the app runs behind HTTPS.
   (await cookies()).set(SESSION_COOKIE, createSession(getDb(), userId), {
-    httpOnly: true,
-    sameSite: "lax",
+    ...sessionCookieOptions(),
     maxAge: 60 * 60 * 24 * SESSION_DAYS,
   });
 }

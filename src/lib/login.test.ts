@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { parseSignIn, parseSignUp } from "./login";
+import { parseSignIn, parseSignUp, sessionCookieOptions } from "./login";
 
 const form = (fields: Record<string, string>) => {
   const f = new FormData();
@@ -29,5 +29,15 @@ describe("parseSignIn", () => {
     expect(parseSignIn(form({ email: " jane@acme.com ", password: "pw" }))).toEqual({ email: "jane@acme.com", password: "pw" });
     expect(parseSignIn(form({ email: "jane@acme.com" }))).toBeNull();
     expect(parseSignIn(form({ email: "jane@acme.com", password: "x".repeat(201) }))).toBeNull();
+  });
+});
+
+describe("sessionCookieOptions", () => {
+  it("is not secure by default, so plain-HTTP localhost works", () => {
+    expect(sessionCookieOptions({}).secure).toBe(false);
+  });
+
+  it("is secure when SECURE_COOKIES is true", () => {
+    expect(sessionCookieOptions({ SECURE_COOKIES: "true" })).toMatchObject({ secure: true, httpOnly: true, sameSite: "lax" });
   });
 });

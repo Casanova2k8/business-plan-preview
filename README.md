@@ -38,6 +38,15 @@ npm run build      # production build
 npx tsc --noEmit   # type check (run after a build)
 ```
 
+## Deploy to Render
+
+`render.yaml` describes the service. In Render, choose **New > Blueprint**,
+pick this repository, paste your OpenAI key when asked (or leave it blank), and
+click **Apply**. The site appears at `https://<name>.onrender.com`.
+
+`SECURE_COOKIES=true` (set in `render.yaml`) marks the sign-in cookie as
+HTTPS-only. Leave it unset when running on plain-HTTP localhost.
+
 ## How it works
 
 | Path | Role |

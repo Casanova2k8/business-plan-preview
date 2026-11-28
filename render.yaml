@@ -1,0 +1,17 @@
+# Render Blueprint: one free Node web service for the preview.
+# On the free plan the SQLite database is wiped on every redeploy or restart.
+services:
+  - type: web
+    name: business-plan-preview
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: SECURE_COOKIES
+        value: "true"
+      - key: OPENAI_API_KEY
+        sync: false

@@ -33,3 +33,11 @@ export function parseSignIn(form: FormData): { email: string; password: string }
   const password = text(form, "password");
   return email && password && password.length <= MAX_PASSWORD ? { email, password } : null;
 }
+
+/**
+ * Options for the session cookie. Set SECURE_COOKIES=true when the site is served
+ * over HTTPS (for example on Render); leave it unset for plain-HTTP localhost.
+ */
+export function sessionCookieOptions(env: Record<string, string | undefined> = process.env) {
+  return { httpOnly: true, sameSite: "lax" as const, secure: env.SECURE_COOKIES === "true" };
+}
