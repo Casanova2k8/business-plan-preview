@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "id": "lean-canvas",
+  "number": "2",
+  "title": "Lean Canvas",
+  "kind": "plan",
+  "best_for": "Startups, new products, early validation",
+  "length": "1 page",
+  "time_to_complete": "1–3 hours",
+  "description": "A startup-focused one-page model. Fill in the boxes roughly in the numbered order. Treat every answer as a guess you'll test with real customers.",
+  "sections": [
+    {
+      "id": "canvas",
+      "number": null,
+      "title": "Canvas",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "canvas.1",
+          "type": "table",
+          "columns": [
+            "#",
+            "Section",
+            "Your Answer"
+          ],
+          "rows": [
+            [
+              {
+                "text": "1",
+                "editable": false
+              },
+              {
+                "text": "**Customer Segments** – Who are your target customers? Who are your *early adopters*?",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "editable": false
+              },
+              {
+                "text": "**Problem** – Top 1–3 problems they face",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "2a",
+                "editable": false
+              },
+              {
+                "text": "**Existing Alternatives** – How do they solve these problems today?",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "3",
+                "editable": false
+              },
+              {
+                "text": "**Unique Value Proposition** – One clear sentence on why you're different and worth paying attention to",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "3a",
+                "editable": false
+              },
+              {
+                "text": "**High-Level Concept** – An \"X for Y\" analogy (e.g., \"Uber for dog walking\")",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "4",
+                "editable": false
+              },
+              {
+                "text": "**Solution** – Top 3 features that solve the problems",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "5",
+                "editable": false
+              },
+              {
+                "text": "**Channels** – How you'll reach customers (free and paid)",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "6",
+                "editable": false
+              },
+              {
+                "text": "**Revenue Streams** – How you make money; pricing model",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "7",
+                "editable": false
+              },
+              {
+                "text": "**Cost Structure** – Main fixed and variable costs",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "8",
+                "editable": false
+              },
+              {
+                "text": "**Key Metrics** – The numbers that show you're succeeding",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "9",
+                "editable": false
+              },
+              {
+                "text": "**Unfair Advantage** – Something that can't easily be copied or bought",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assumptions-to-test",
+      "number": null,
+      "title": "Assumptions to Test",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "assumptions-to-test.1",
+          "type": "table",
+          "columns": [
+            "Assumption",
+            "How I'll test it",
+            "Success looks like",
+            "Result"
+          ],
+          "rows": [
+            [
+              {
+                "text": "[e.g., Customers will pay $20/month]",
+                "editable": true,
+                "placeholders": [
+                  "e.g., Customers will pay $20/month"
+                ]
+              },
+              {
+                "text": "[e.g., Pre-sale landing page]",
+                "editable": true,
+                "placeholders": [
+                  "e.g., Pre-sale landing page"
+                ]
+              },
+              {
+                "text": "[e.g., 20 sign-ups in 2 weeks]",
+                "editable": true,
+                "placeholders": [
+                  "e.g., 20 sign-ups in 2 weeks"
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

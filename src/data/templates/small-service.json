@@ -1,0 +1,774 @@
+{
+  "schema_version": 1,
+  "id": "small-service",
+  "number": "4",
+  "title": "Small Service Business Plan",
+  "kind": "plan",
+  "best_for": "Freelancers, consultants, trades, local services",
+  "length": "3–6 pages",
+  "time_to_complete": "1–2 days",
+  "description": "For freelancers, consultants, tradespeople, cleaners, coaches, designers, and other service providers.",
+  "sections": [
+    {
+      "id": "about-my-business",
+      "number": "4.1",
+      "title": "About My Business",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "about-my-business.1",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "business-name",
+              "label": "Business name",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "services-offered",
+              "label": "Services offered",
+              "text": "[List]",
+              "editable": true,
+              "placeholders": [
+                "List"
+              ]
+            },
+            {
+              "id": "service-area",
+              "label": "Service area",
+              "text": "[City/region or remote]",
+              "editable": true,
+              "placeholders": [
+                "City/region or remote"
+              ]
+            },
+            {
+              "id": "why-im-starting-this",
+              "label": "Why I'm starting this",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "my-qualifications",
+              "label": "My qualifications",
+              "text": "[Training, certifications, years of experience]",
+              "editable": true,
+              "placeholders": [
+                "Training, certifications, years of experience"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my-ideal-client",
+      "number": "4.2",
+      "title": "My Ideal Client",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "my-ideal-client.1",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "who-they-are",
+              "label": "Who they are",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "what-they-struggle-with",
+              "label": "What they struggle with",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "where-ill-find-them",
+              "label": "Where I'll find them",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "what-they-currently-pay-for-similar-services",
+              "label": "What they currently pay for similar services",
+              "text": "$[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "services-and-pricing",
+      "number": "4.3",
+      "title": "Services and Pricing",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "services-and-pricing.1",
+          "type": "table",
+          "columns": [
+            "Service / Package",
+            "What's Included",
+            "Price",
+            "Time Required",
+            "Effective Hourly Rate"
+          ],
+          "rows": [
+            [
+              {
+                "text": "[Basic]",
+                "editable": true,
+                "placeholders": [
+                  "Basic"
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ] hrs",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[Standard]",
+                "editable": true,
+                "placeholders": [
+                  "Standard"
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ] hrs",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[Premium]",
+                "editable": true,
+                "placeholders": [
+                  "Premium"
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ] hrs",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "id": "services-and-pricing.2",
+          "type": "heading",
+          "text": "Pricing check:"
+        },
+        {
+          "id": "services-and-pricing.3",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "target-annual-income",
+              "label": "Target annual income",
+              "text": "$[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "annual-business-expenses",
+              "operator": "+",
+              "label": "Annual business expenses",
+              "text": "$[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "taxes-estimate",
+              "operator": "+",
+              "label": "Taxes (estimate)",
+              "text": "$[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "total-revenue-needed",
+              "operator": "=",
+              "label": "Total revenue needed",
+              "text": "$[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "billable-hours-per-year-e-g-25-hrs-week-46-weeks-1-150",
+              "operator": "÷",
+              "label": "Billable hours per year (e.g., 25 hrs/week × 46 weeks = 1,150)",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "minimum-hourly-rate",
+              "operator": "=",
+              "label": "Minimum hourly rate",
+              "text": "$[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "getting-clients",
+      "number": "4.4",
+      "title": "Getting Clients",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "getting-clients.1",
+          "type": "table",
+          "columns": [
+            "Method",
+            "Action Steps",
+            "Weekly Time"
+          ],
+          "rows": [
+            [
+              {
+                "text": "[Referrals / word of mouth]",
+                "editable": true,
+                "placeholders": [
+                  "Referrals / word of mouth"
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ] hrs",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[Google Business Profile / local SEO]",
+                "editable": true,
+                "placeholders": [
+                  "Google Business Profile / local SEO"
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ] hrs",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[Social media / portfolio]",
+                "editable": true,
+                "placeholders": [
+                  "Social media / portfolio"
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ] hrs",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[Networking / partnerships]",
+                "editable": true,
+                "placeholders": [
+                  "Networking / partnerships"
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ] hrs",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "id": "getting-clients.2",
+          "type": "list",
+          "style": "fields",
+          "items": [
+            {
+              "id": "goal",
+              "label": "Goal",
+              "text": "[ ] new clients per month",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "operations",
+      "number": "4.5",
+      "title": "Operations",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "operations.1",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "booking-and-scheduling",
+              "label": "Booking and scheduling",
+              "text": "[Tool or process]",
+              "editable": true,
+              "placeholders": [
+                "Tool or process"
+              ]
+            },
+            {
+              "id": "contracts-and-agreements",
+              "label": "Contracts and agreements",
+              "text": "[Template, terms]",
+              "editable": true,
+              "placeholders": [
+                "Template, terms"
+              ]
+            },
+            {
+              "id": "invoicing-and-payment",
+              "label": "Invoicing and payment",
+              "text": "[Tool, payment terms, e.g., Net 15, deposit required]",
+              "editable": true,
+              "placeholders": [
+                "Tool, payment terms, e.g., Net 15, deposit required"
+              ]
+            },
+            {
+              "id": "tools-and-equipment-needed",
+              "label": "Tools and equipment needed",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "insurance",
+              "label": "Insurance",
+              "text": "[General liability, professional liability/E&O]",
+              "editable": true,
+              "placeholders": [
+                "General liability, professional liability/E&O"
+              ]
+            },
+            {
+              "id": "licences-permits",
+              "label": "Licences/permits",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "number": "4.6",
+      "title": "Money",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "money.1",
+          "type": "table",
+          "columns": [
+            "Startup Costs",
+            "Amount"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Equipment / tools",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Website / branding",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Registration / licences",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Insurance (first year)",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Initial marketing",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "**Total**",
+                "editable": false
+              },
+              {
+                "text": "**$[ ]**",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "id": "money.2",
+          "type": "table",
+          "columns": [
+            "Monthly Expenses",
+            "Amount"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Software / subscriptions",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Phone / internet",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Transportation",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Marketing",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Supplies",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "**Total**",
+                "editable": false
+              },
+              {
+                "text": "**$[ ]**",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "id": "money.3",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "monthly-revenue-goal",
+              "label": "Monthly revenue goal",
+              "text": "$[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "clients-projects-needed-per-month",
+              "label": "Clients/projects needed per month",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12-month-goals",
+      "number": "4.7",
+      "title": "12-Month Goals",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "12-month-goals.1",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "3-months",
+              "label": "3 months",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "6-months",
+              "label": "6 months",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "12-months",
+              "label": "12 months",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

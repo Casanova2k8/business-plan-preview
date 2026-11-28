@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "how_to_use": [
+    {
+      "id": "item-1",
+      "text": "**Start small.** Fill in the One-Page Plan or Lean Canvas first, even if you need a full plan later. It forces clarity.",
+      "editable": false
+    },
+    {
+      "id": "item-2",
+      "text": "**Be specific.** \"Small businesses\" is weak; \"independent coffee shops in Toronto with 1–3 locations\" is strong.",
+      "editable": false
+    },
+    {
+      "id": "item-3",
+      "text": "**Show your evidence.** Back up claims with numbers, customer conversations, quotes, or research, and note your sources.",
+      "editable": false
+    },
+    {
+      "id": "item-4",
+      "text": "**Be honest about risks.** Readers trust a plan more when it names its weaknesses and explains how you'll handle them.",
+      "editable": false
+    },
+    {
+      "id": "item-5",
+      "text": "**Revisit often.** A business plan is a living document. Review it every quarter and update it when something major changes.",
+      "editable": false
+    }
+  ],
+  "final_checklist": [
+    {
+      "id": "item-1",
+      "checked": false,
+      "text": "Executive summary is clear and fits on 1–2 pages",
+      "editable": false
+    },
+    {
+      "id": "item-2",
+      "checked": false,
+      "text": "Target customer is specific, not \"everyone\"",
+      "editable": false
+    },
+    {
+      "id": "item-3",
+      "checked": false,
+      "text": "Competitors are named, and your advantage is explained",
+      "editable": false
+    },
+    {
+      "id": "item-4",
+      "checked": false,
+      "text": "Every financial number is backed by a stated assumption",
+      "editable": false
+    },
+    {
+      "id": "item-5",
+      "checked": false,
+      "text": "Cash flow never goes negative without a plan to cover it",
+      "editable": false
+    },
+    {
+      "id": "item-6",
+      "checked": false,
+      "text": "Funding request states exactly how much, what for, and on what terms",
+      "editable": false
+    },
+    {
+      "id": "item-7",
+      "checked": false,
+      "text": "Risks are named, with a plan for each",
+      "editable": false
+    },
+    {
+      "id": "item-8",
+      "checked": false,
+      "text": "Spelling, grammar, and formatting have been checked",
+      "editable": false
+    },
+    {
+      "id": "item-9",
+      "checked": false,
+      "text": "Someone outside the business has read it and given feedback",
+      "editable": false
+    },
+    {
+      "id": "item-10",
+      "checked": false,
+      "text": "An accountant or advisor has reviewed the financials (recommended for loans and investment)",
+      "editable": false
+    }
+  ],
+  "disclaimer": "These templates are general starting points, not legal, tax, or financial advice. Requirements for business registration, licensing, taxes, and charitable status vary by country, province, and state, so check with local authorities or a qualified professional."
+}

@@ -1,0 +1,1981 @@
+{
+  "schema_version": 1,
+  "id": "financials",
+  "number": null,
+  "title": "Financial Templates",
+  "kind": "appendix",
+  "best_for": "Use with any plan above",
+  "length": null,
+  "time_to_complete": null,
+  "description": "Use these with any plan. If you're seeking a loan or investment, have an accountant review your numbers.",
+  "sections": [
+    {
+      "id": "startup-costs",
+      "number": "A",
+      "title": "Startup Costs",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "startup-costs.1",
+          "type": "table",
+          "columns": [
+            "One-Time Expense",
+            "Amount"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Business registration and licences",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Legal and accounting setup",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Equipment and furniture",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Renovations / leasehold improvements",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Initial inventory",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Website and branding",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Security deposits (rent, utilities)",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Pre-launch marketing",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Insurance (first payment)",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Other: [ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "**Subtotal**",
+                "editable": false
+              },
+              {
+                "text": "**$[ ]**",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Working capital reserve (3–6 months of expenses)",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "**Total Startup Capital Needed**",
+                "editable": false
+              },
+              {
+                "text": "**$[ ]**",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "monthly-operating-expenses",
+      "number": "B",
+      "title": "Monthly Operating Expenses",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "monthly-operating-expenses.1",
+          "type": "table",
+          "columns": [
+            "Expense",
+            "Monthly",
+            "Annual"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Rent / lease",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Utilities",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Salaries and wages",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Owner's pay",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Payroll taxes / benefits",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Insurance",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Software and subscriptions",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Marketing and advertising",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Professional fees (accounting, legal)",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Loan payments",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Supplies",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Transportation",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Other: [ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "**Total Fixed Costs**",
+                "editable": false
+              },
+              {
+                "text": "**$[ ]**",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "**$[ ]**",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12-month-sales-forecast",
+      "number": "C",
+      "title": "12-Month Sales Forecast",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "12-month-sales-forecast.1",
+          "type": "table",
+          "columns": [
+            "Month",
+            "Units Sold",
+            "Price per Unit",
+            "Revenue",
+            "Cost of Goods Sold",
+            "Gross Profit"
+          ],
+          "rows": [
+            [
+              {
+                "text": "1",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "3",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "4",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "5",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "6",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "7",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "8",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "9",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "10",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "11",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "12",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "**Total**",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "projected-income-statement-profit-and-loss",
+      "number": "D",
+      "title": "Projected Income Statement (Profit & Loss)",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "projected-income-statement-profit-and-loss.1",
+          "type": "table",
+          "columns": [
+            "",
+            "Year 1",
+            "Year 2",
+            "Year 3"
+          ],
+          "rows": [
+            [
+              {
+                "text": "**Revenue**",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Cost of goods sold (COGS)",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "**Gross Profit**",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Gross margin %",
+                "editable": false
+              },
+              {
+                "text": "[ ]%",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]%",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]%",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Operating expenses",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "**Operating Profit (EBIT)**",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Interest expense",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Taxes",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "**Net Profit**",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Net margin %",
+                "editable": false
+              },
+              {
+                "text": "[ ]%",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]%",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]%",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "monthly-cash-flow-projection",
+      "number": "E",
+      "title": "Monthly Cash Flow Projection",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "monthly-cash-flow-projection.1",
+          "type": "table",
+          "columns": [
+            "",
+            "Month 1",
+            "Month 2",
+            "Month 3",
+            "…",
+            "Month 12"
+          ],
+          "rows": [
+            [
+              {
+                "text": "**Opening cash balance**",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "**Cash in**",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "Sales (cash received)",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "Loans / investment",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "Other income",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "**Total cash in**",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "**Cash out**",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "Inventory / COGS",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "Operating expenses",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "Equipment purchases",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "Loan repayments",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "Owner withdrawals",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "**Total cash out**",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "**Net cash flow** (in − out)",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "**Closing cash balance**",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "monthly-cash-flow-projection.2",
+          "type": "quote",
+          "lines": [
+            {
+              "text": "**Tip:** Closing balance for one month becomes the opening balance for the next. If any month goes negative, you need more funding, lower costs, or faster customer payments.",
+              "editable": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "break-even-analysis",
+      "number": "F",
+      "title": "Break-Even Analysis",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "break-even-analysis.1",
+          "type": "table",
+          "columns": [
+            "Item",
+            "Value"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Total monthly fixed costs",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Price per unit",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Variable cost per unit",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Contribution margin per unit (price − variable cost)",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "**Break-even units per month** (fixed costs ÷ contribution margin)",
+                "editable": false
+              },
+              {
+                "text": "**[ ]**",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "**Break-even revenue per month** (break-even units × price)",
+                "editable": false
+              },
+              {
+                "text": "**$[ ]**",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "id": "break-even-analysis.2",
+          "type": "paragraph",
+          "text": "**Example:** Fixed costs $6,000/month, price $50, variable cost $20. Contribution margin = $30. Break-even = 6,000 ÷ 30 = **200 units/month** ($10,000 revenue).",
+          "editable": false
+        }
+      ]
+    },
+    {
+      "id": "projected-balance-sheet-year-end",
+      "number": "G",
+      "title": "Projected Balance Sheet (Year-End)",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "projected-balance-sheet-year-end.1",
+          "type": "table",
+          "columns": [
+            "",
+            "Year 1",
+            "Year 2",
+            "Year 3"
+          ],
+          "rows": [
+            [
+              {
+                "text": "**Assets**",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "Cash",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Accounts receivable",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Inventory",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Equipment (net of depreciation)",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "**Total Assets**",
+                "editable": false
+              },
+              {
+                "text": "**$[ ]**",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "**$[ ]**",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "**$[ ]**",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "**Liabilities**",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "Accounts payable",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Loans",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "**Total Liabilities**",
+                "editable": false
+              },
+              {
+                "text": "**$[ ]**",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "**$[ ]**",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "**$[ ]**",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "**Owner's Equity** (assets − liabilities)",
+                "editable": false
+              },
+              {
+                "text": "**$[ ]**",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "**$[ ]**",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "**$[ ]**",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

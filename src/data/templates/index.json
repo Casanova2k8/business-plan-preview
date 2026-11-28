@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "source": "plan-templates.md",
+  "description": "Business plan templates you can copy and fill in. Pick the one that fits your stage, then replace everything in `[brackets]` with your own details.",
+  "templates": [
+    {
+      "id": "one-page",
+      "number": "1",
+      "title": "One-Page Business Plan",
+      "kind": "plan",
+      "best_for": "Testing an idea fast, clarifying your thinking",
+      "length": "1 page",
+      "time_to_complete": "1–2 hours",
+      "file": "one-page.json",
+      "sections": 11
+    },
+    {
+      "id": "lean-canvas",
+      "number": "2",
+      "title": "Lean Canvas",
+      "kind": "plan",
+      "best_for": "Startups, new products, early validation",
+      "length": "1 page",
+      "time_to_complete": "1–3 hours",
+      "file": "lean-canvas.json",
+      "sections": 2
+    },
+    {
+      "id": "traditional",
+      "number": "3",
+      "title": "Traditional Business Plan",
+      "kind": "plan",
+      "best_for": "Bank loans, investors, grants, formal partners",
+      "length": "15–40 pages",
+      "time_to_complete": "1–4 weeks",
+      "file": "traditional.json",
+      "sections": 14
+    },
+    {
+      "id": "small-service",
+      "number": "4",
+      "title": "Small Service Business Plan",
+      "kind": "plan",
+      "best_for": "Freelancers, consultants, trades, local services",
+      "length": "3–6 pages",
+      "time_to_complete": "1–2 days",
+      "file": "small-service.json",
+      "sections": 7
+    },
+    {
+      "id": "ecommerce",
+      "number": "5",
+      "title": "Online / E-commerce Business Plan",
+      "kind": "plan",
+      "best_for": "Online stores, digital products, subscriptions",
+      "length": "5–10 pages",
+      "time_to_complete": "2–4 days",
+      "file": "ecommerce.json",
+      "sections": 8
+    },
+    {
+      "id": "nonprofit",
+      "number": "6",
+      "title": "Nonprofit / Social Enterprise Plan",
+      "kind": "plan",
+      "best_for": "Charities, community organizations, mission-led ventures",
+      "length": "8–20 pages",
+      "time_to_complete": "1–3 weeks",
+      "file": "nonprofit.json",
+      "sections": 9
+    },
+    {
+      "id": "financials",
+      "number": null,
+      "title": "Financial Templates",
+      "kind": "appendix",
+      "best_for": "Use with any plan above",
+      "length": null,
+      "time_to_complete": null,
+      "file": "financials.json",
+      "sections": 7
+    }
+  ]
+}

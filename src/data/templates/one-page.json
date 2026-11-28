@@ -1,0 +1,426 @@
+{
+  "schema_version": 1,
+  "id": "one-page",
+  "number": "1",
+  "title": "One-Page Business Plan",
+  "kind": "plan",
+  "best_for": "Testing an idea fast, clarifying your thinking",
+  "length": "1 page",
+  "time_to_complete": "1–2 hours",
+  "description": "Use this to get your idea out of your head and onto paper. Keep each answer to 1–3 sentences.",
+  "sections": [
+    {
+      "id": "details",
+      "number": null,
+      "title": "Details",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "details.1",
+          "type": "list",
+          "style": "fields",
+          "items": [
+            {
+              "id": "business-name",
+              "label": "Business name",
+              "text": "[Name]",
+              "editable": true,
+              "placeholders": [
+                "Name"
+              ]
+            },
+            {
+              "id": "owners",
+              "label": "Owner(s)",
+              "text": "[Name(s)]",
+              "editable": true,
+              "placeholders": [
+                "Name(s)"
+              ]
+            },
+            {
+              "id": "date",
+              "label": "Date",
+              "text": "[Date]",
+              "editable": true,
+              "placeholders": [
+                "Date"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-vision",
+      "number": null,
+      "title": "The Vision",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "the-vision.1",
+          "type": "prompt",
+          "question": "What will your business look like in 3–5 years if it succeeds?",
+          "answer": [
+            {
+              "text": "[Your answer]",
+              "editable": true,
+              "placeholders": [
+                "Your answer"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-problem",
+      "number": null,
+      "title": "The Problem",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "the-problem.1",
+          "type": "prompt",
+          "question": "What problem, need, or frustration does your customer have?",
+          "answer": [
+            {
+              "text": "[Your answer]",
+              "editable": true,
+              "placeholders": [
+                "Your answer"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-solution",
+      "number": null,
+      "title": "The Solution",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "the-solution.1",
+          "type": "prompt",
+          "question": "What are you offering, and how does it solve the problem?",
+          "answer": [
+            {
+              "text": "[Your answer]",
+              "editable": true,
+              "placeholders": [
+                "Your answer"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "target-customer",
+      "number": null,
+      "title": "Target Customer",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "target-customer.1",
+          "type": "prompt",
+          "question": "Who exactly will buy from you? (Age, location, job, income, habits, business type, etc.)",
+          "answer": [
+            {
+              "text": "[Your answer]",
+              "editable": true,
+              "placeholders": [
+                "Your answer"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why-you",
+      "number": null,
+      "title": "Why You?",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "why-you.1",
+          "type": "prompt",
+          "question": "What makes you different from or better than the alternatives?",
+          "answer": [
+            {
+              "text": "[Your answer]",
+              "editable": true,
+              "placeholders": [
+                "Your answer"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "how-you-make-money",
+      "number": null,
+      "title": "How You Make Money",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "how-you-make-money.1",
+          "type": "prompt",
+          "question": "What do you sell, and at what price?",
+          "answer": [
+            {
+              "text": "[Product/service] at [$ price] per [unit / month / project]",
+              "editable": true,
+              "placeholders": [
+                "Product/service",
+                "$ price",
+                "unit / month / project"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "how-youll-reach-customers",
+      "number": null,
+      "title": "How You'll Reach Customers",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "how-youll-reach-customers.1",
+          "type": "prompt",
+          "question": "What are your top 2–3 marketing or sales channels?",
+          "answer": [
+            {
+              "text": "1. [Channel]",
+              "editable": true,
+              "placeholders": [
+                "Channel"
+              ]
+            },
+            {
+              "text": "2. [Channel]",
+              "editable": true,
+              "placeholders": [
+                "Channel"
+              ]
+            },
+            {
+              "text": "3. [Channel]",
+              "editable": true,
+              "placeholders": [
+                "Channel"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-numbers",
+      "number": null,
+      "title": "Key Numbers",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "key-numbers.1",
+          "type": "table",
+          "columns": [
+            "Item",
+            "Amount"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Startup costs",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Monthly operating costs",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Price per sale",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Sales needed per month to break even",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Revenue goal for Year 1",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-90-days",
+      "number": null,
+      "title": "Next 90 Days",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "next-90-days.1",
+          "type": "table",
+          "columns": [
+            "Goal",
+            "Deadline",
+            "Owner"
+          ],
+          "rows": [
+            [
+              {
+                "text": "[Goal 1]",
+                "editable": true,
+                "placeholders": [
+                  "Goal 1"
+                ]
+              },
+              {
+                "text": "[Date]",
+                "editable": true,
+                "placeholders": [
+                  "Date"
+                ]
+              },
+              {
+                "text": "[Name]",
+                "editable": true,
+                "placeholders": [
+                  "Name"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[Goal 2]",
+                "editable": true,
+                "placeholders": [
+                  "Goal 2"
+                ]
+              },
+              {
+                "text": "[Date]",
+                "editable": true,
+                "placeholders": [
+                  "Date"
+                ]
+              },
+              {
+                "text": "[Name]",
+                "editable": true,
+                "placeholders": [
+                  "Name"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[Goal 3]",
+                "editable": true,
+                "placeholders": [
+                  "Goal 3"
+                ]
+              },
+              {
+                "text": "[Date]",
+                "editable": true,
+                "placeholders": [
+                  "Date"
+                ]
+              },
+              {
+                "text": "[Name]",
+                "editable": true,
+                "placeholders": [
+                  "Name"
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biggest-risks",
+      "number": null,
+      "title": "Biggest Risks",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "biggest-risks.1",
+          "type": "quote",
+          "lines": [
+            {
+              "text": "1. [Risk] → [How you'll reduce it]",
+              "editable": true,
+              "placeholders": [
+                "Risk",
+                "How you'll reduce it"
+              ]
+            },
+            {
+              "text": "2. [Risk] → [How you'll reduce it]",
+              "editable": true,
+              "placeholders": [
+                "Risk",
+                "How you'll reduce it"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,934 @@
+{
+  "schema_version": 1,
+  "id": "ecommerce",
+  "number": "5",
+  "title": "Online / E-commerce Business Plan",
+  "kind": "plan",
+  "best_for": "Online stores, digital products, subscriptions",
+  "length": "5–10 pages",
+  "time_to_complete": "2–4 days",
+  "description": "For online stores, digital products, apps, courses, and subscription businesses.",
+  "sections": [
+    {
+      "id": "business-overview",
+      "number": "5.1",
+      "title": "Business Overview",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "business-overview.1",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "store-brand-name",
+              "label": "Store/brand name",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "website-domain",
+              "label": "Website/domain",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "what-you-sell",
+              "label": "What you sell",
+              "text": "[Physical products / digital products / subscriptions / services]",
+              "editable": true,
+              "placeholders": [
+                "Physical products / digital products / subscriptions / services"
+              ]
+            },
+            {
+              "id": "business-model",
+              "label": "Business model",
+              "text": "[Own inventory / dropshipping / print-on-demand / marketplace seller / SaaS / membership]",
+              "editable": true,
+              "placeholders": [
+                "Own inventory / dropshipping / print-on-demand / marketplace seller / SaaS / membership"
+              ]
+            },
+            {
+              "id": "sales-platforms",
+              "label": "Sales platforms",
+              "text": "[Own website, Amazon, Etsy, app stores, social commerce, etc.]",
+              "editable": true,
+              "placeholders": [
+                "Own website, Amazon, Etsy, app stores, social commerce, etc."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product-line",
+      "number": "5.2",
+      "title": "Product Line",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "product-line.1",
+          "type": "table",
+          "columns": [
+            "Product",
+            "Cost (COGS)",
+            "Shipping/Fees",
+            "Selling Price",
+            "Profit per Unit",
+            "Margin"
+          ],
+          "rows": [
+            [
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]%",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]%",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "id": "product-line.2",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "sourcing-manufacturing",
+              "label": "Sourcing / manufacturing",
+              "text": "[Suppliers, location, minimum order quantities, lead times]",
+              "editable": true,
+              "placeholders": [
+                "Suppliers, location, minimum order quantities, lead times"
+              ]
+            },
+            {
+              "id": "inventory-approach",
+              "label": "Inventory approach",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "target-customer-and-niche",
+      "number": "5.3",
+      "title": "Target Customer and Niche",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "target-customer-and-niche.1",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "niche",
+              "label": "Niche",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "customer-persona",
+              "label": "Customer persona",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "why-they-buy-online",
+              "label": "Why they buy online",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "top-competitors-with-urls",
+              "label": "Top competitors (with URLs)",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traffic-and-customer-acquisition",
+      "number": "5.4",
+      "title": "Traffic and Customer Acquisition",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "traffic-and-customer-acquisition.1",
+          "type": "table",
+          "columns": [
+            "Channel",
+            "Strategy",
+            "Monthly Budget",
+            "Target Monthly Visitors"
+          ],
+          "rows": [
+            [
+              {
+                "text": "SEO / content",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Paid social ads",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Search ads",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Email marketing",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Influencers / affiliates",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Marketplaces",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-conversion-funnel",
+      "number": "5.5",
+      "title": "The Conversion Funnel",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "the-conversion-funnel.1",
+          "type": "table",
+          "columns": [
+            "Stage",
+            "Metric",
+            "Target"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Monthly website visitors",
+                "editable": false
+              },
+              {
+                "text": "Visitors",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Add to cart rate",
+                "editable": false
+              },
+              {
+                "text": "% of visitors",
+                "editable": false
+              },
+              {
+                "text": "[ ]%",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Conversion rate",
+                "editable": false
+              },
+              {
+                "text": "% of visitors who buy",
+                "editable": false
+              },
+              {
+                "text": "[ ]%",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Average order value (AOV)",
+                "editable": false
+              },
+              {
+                "text": "$ per order",
+                "editable": false
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Repeat purchase rate",
+                "editable": false
+              },
+              {
+                "text": "% who buy again",
+                "editable": false
+              },
+              {
+                "text": "[ ]%",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "**Projected monthly revenue**",
+                "editable": false
+              },
+              {
+                "text": "Visitors × Conversion × AOV",
+                "editable": false
+              },
+              {
+                "text": "**$[ ]**",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "operations-and-tech-stack",
+      "number": "5.6",
+      "title": "Operations and Tech Stack",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "operations-and-tech-stack.1",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "e-commerce-platform",
+              "label": "E-commerce platform",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "payment-processing",
+              "label": "Payment processing",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "shipping-and-fulfillment",
+              "label": "Shipping and fulfillment",
+              "text": "[In-house / third-party logistics (3PL) / dropship]",
+              "editable": true,
+              "placeholders": [
+                "In-house / third-party logistics (3PL) / dropship"
+              ]
+            },
+            {
+              "id": "returns-policy",
+              "label": "Returns policy",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "customer-service",
+              "label": "Customer service",
+              "text": "[Channels, response time goal]",
+              "editable": true,
+              "placeholders": [
+                "Channels, response time goal"
+              ]
+            },
+            {
+              "id": "email-marketing-tools",
+              "label": "Email/marketing tools",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "analytics",
+              "label": "Analytics",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "legal-pages-needed",
+              "label": "Legal pages needed",
+              "text": "[Privacy policy, terms of service, refund policy, shipping policy]",
+              "editable": true,
+              "placeholders": [
+                "Privacy policy, terms of service, refund policy, shipping policy"
+              ]
+            },
+            {
+              "id": "sales-tax-handling",
+              "label": "Sales tax handling",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-metrics-dashboard",
+      "number": "5.7",
+      "title": "Key Metrics Dashboard",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "key-metrics-dashboard.1",
+          "type": "table",
+          "columns": [
+            "Metric",
+            "Month 1",
+            "Month 3",
+            "Month 6",
+            "Month 12"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Revenue",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "Orders",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "Customer acquisition cost (CAC)",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "Customer lifetime value (LTV)",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "LTV:CAC ratio (aim for 3:1 or better)",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "Email subscribers",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "Monthly recurring revenue (if subscription)",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "Churn rate (if subscription)",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "launch-plan",
+      "number": "5.8",
+      "title": "Launch Plan",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "launch-plan.1",
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Tasks",
+            "Dates"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Pre-launch",
+                "editable": false
+              },
+              {
+                "text": "[Build site, source product, grow email waitlist, create content]",
+                "editable": true,
+                "placeholders": [
+                  "Build site, source product, grow email waitlist, create content"
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Launch",
+                "editable": false
+              },
+              {
+                "text": "[Launch offer, announce to list, start ads, outreach]",
+                "editable": true,
+                "placeholders": [
+                  "Launch offer, announce to list, start ads, outreach"
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Post-launch",
+                "editable": false
+              },
+              {
+                "text": "[Collect reviews, optimize conversion, expand channels]",
+                "editable": true,
+                "placeholders": [
+                  "Collect reviews, optimize conversion, expand channels"
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

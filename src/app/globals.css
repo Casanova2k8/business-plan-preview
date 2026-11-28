@@ -1,0 +1,192 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens. The brand palette comes from CLAUDE.md (ink, paper, slate,
+ * teal, sage, volt, signal); the role tokens below map it onto light and dark
+ * themes. Volt only ever sits on ink or behind ink text: it fails contrast on
+ * paper. The plan preview is always a light "sheet", like printed paper.
+ */
+:root {
+  --ink: #14181f;
+  --paper: #f4f3ee;
+  --slate: #5b6472;
+  --teal: #1f5f5b;
+  --sage: #a9bdb1;
+  --volt: #c8f03c;
+  --signal: #ff5a4e;
+
+  --bg: var(--paper);
+  --surface: #ffffff;
+  --fg: var(--ink);
+  --muted: var(--slate);
+  --rule: #e0ded6;
+  --accent: var(--teal);
+  --accent-fg: #ffffff;
+  --focus: var(--teal);
+  /* Signal is for fills; this darker red is AA-legible as text on light backgrounds. */
+  --danger: #b3261e;
+
+  --sheet: #ffffff;
+  --sheet-fg: var(--ink);
+  --sheet-muted: #f4f3ee;
+  --blank-empty: #f1f8d2;
+  --blank-filled: #e4eee9;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e1116;
+    --surface: #171b22;
+    --fg: #eceee9;
+    --muted: #9aa3b0;
+    --rule: #2a303a;
+    --accent: #8cc7bd;
+    --accent-fg: var(--ink);
+    --focus: var(--volt);
+    --danger: #ff8a80;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-rule: var(--rule);
+  --color-accent: var(--accent);
+  --color-danger: var(--danger);
+  --color-ink: var(--ink);
+  --color-paper: var(--paper);
+  --color-sage: var(--sage);
+  --color-volt: var(--volt);
+  /* "teal" follows the theme, so it stays legible in dark mode. */
+  --color-teal: var(--accent);
+  --color-sheet-muted: var(--sheet-muted);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-source-serif), Georgia, serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-rule bg-surface p-5 shadow-[0_1px_2px_rgb(20_24_31/0.04)];
+  }
+  .chip {
+    @apply rounded-full border border-rule px-2.5 py-0.5 text-muted;
+  }
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.14em] text-teal;
+  }
+  .section-title {
+    @apply text-xs font-semibold uppercase tracking-[0.14em] text-muted;
+  }
+  .link {
+    @apply font-medium text-teal underline-offset-4 hover:underline;
+  }
+  .alert {
+    @apply rounded-lg border px-3 py-2 text-sm;
+    border-color: color-mix(in srgb, var(--signal) 45%, transparent);
+    background: color-mix(in srgb, var(--signal) 10%, transparent);
+    color: var(--danger);
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    background: var(--accent);
+    color: var(--accent-fg);
+    @apply shadow-sm hover:opacity-90;
+  }
+  .btn-secondary {
+    @apply border border-rule bg-surface hover:border-teal;
+  }
+  .btn-ghost {
+    @apply text-muted hover:text-fg;
+  }
+  .input {
+    @apply block w-full resize-none rounded-lg border border-rule bg-surface px-3 py-2 text-sm leading-relaxed outline-none placeholder:text-muted/70 focus:border-teal focus:ring-2 focus:ring-teal/20;
+  }
+  /* "Draft · needs review": ink on volt, the one place the accent is loud. */
+  .badge-draft {
+    @apply inline-flex shrink-0 items-center rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide whitespace-nowrap;
+    background: var(--volt);
+    color: var(--ink);
+  }
+  .draft-notice {
+    @apply mb-6 rounded-lg border-l-4 px-3 py-2 text-xs font-medium;
+    border-color: var(--volt);
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  /* The plan preview: a fixed light sheet in both themes. */
+  .sheet {
+    background: var(--sheet);
+    color: var(--sheet-fg);
+    --muted: #5b6472;
+    --rule: #e0ded6;
+    --accent: #1f5f5b;
+    @apply rounded-2xl border border-rule p-6 shadow-sm sm:p-10;
+  }
+  .blank {
+    @apply rounded-sm px-0.5 text-left;
+    font: inherit;
+    box-decoration-break: clone;
+  }
+  .blank-empty {
+    background: var(--blank-empty);
+    color: #4d5a1a;
+  }
+  .blank-filled {
+    background: var(--blank-filled);
+  }
+  button.blank {
+    @apply cursor-pointer hover:outline hover:outline-1 hover:outline-accent;
+  }
+  .doc-table {
+    @apply w-full border-collapse text-sm;
+  }
+  .doc-table th,
+  .doc-table td {
+    @apply border border-rule px-2 py-1.5 text-left align-top;
+  }
+  .doc-table th {
+    background: var(--sheet-muted);
+    @apply font-semibold;
+  }
+}
+
+@media print {
+  @page {
+    margin: 18mm;
+  }
+  body {
+    background: #fff;
+  }
+  .sheet {
+    border: 0;
+    box-shadow: none;
+    padding: 0;
+  }
+  /* The draft notice prints as a plain bordered line. */
+  .draft-notice {
+    background: none;
+    color: #000;
+    border: 1px solid #000;
+  }
+  /* Filled answers print as plain text; unfilled blanks stay highlighted. */
+  .blank-filled {
+    background: none;
+  }
+}

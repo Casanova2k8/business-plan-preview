@@ -1,0 +1,2065 @@
+{
+  "schema_version": 1,
+  "id": "traditional",
+  "number": "3",
+  "title": "Traditional Business Plan",
+  "kind": "plan",
+  "best_for": "Bank loans, investors, grants, formal partners",
+  "length": "15–40 pages",
+  "time_to_complete": "1–4 weeks",
+  "description": "The standard format lenders, investors, and grant programs expect. Write the Executive Summary **last**, even though it appears first.",
+  "sections": [
+    {
+      "id": "cover-page",
+      "number": null,
+      "title": "Cover Page",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "cover-page.1",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "item-1",
+              "text": "Business name and logo",
+              "editable": false
+            },
+            {
+              "id": "item-2",
+              "text": "Tagline (optional)",
+              "editable": false
+            },
+            {
+              "id": "item-3",
+              "text": "Owner name(s) and contact information",
+              "editable": false
+            },
+            {
+              "id": "item-4",
+              "text": "Date",
+              "editable": false
+            },
+            {
+              "id": "item-5",
+              "text": "Confidentiality statement (if sharing with investors)",
+              "editable": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "table-of-contents",
+      "number": null,
+      "title": "Table of Contents",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "table-of-contents.1",
+          "type": "paragraph",
+          "text": "[List sections with page numbers]",
+          "editable": true,
+          "placeholders": [
+            "List sections with page numbers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "executive-summary",
+      "number": "3.1",
+      "title": "Executive Summary",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "executive-summary.1",
+          "type": "note",
+          "text": "1–2 pages. A standalone snapshot; many readers only read this section."
+        },
+        {
+          "id": "executive-summary.2",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "business-overview",
+              "label": "Business overview",
+              "text": "[What you do, in 2–3 sentences]",
+              "editable": true,
+              "placeholders": [
+                "What you do, in 2–3 sentences"
+              ]
+            },
+            {
+              "id": "mission-statement",
+              "label": "Mission statement",
+              "text": "[Why the business exists]",
+              "editable": true,
+              "placeholders": [
+                "Why the business exists"
+              ]
+            },
+            {
+              "id": "the-opportunity",
+              "label": "The opportunity",
+              "text": "[The problem and market size]",
+              "editable": true,
+              "placeholders": [
+                "The problem and market size"
+              ]
+            },
+            {
+              "id": "products-services",
+              "label": "Products/services",
+              "text": "[What you sell]",
+              "editable": true,
+              "placeholders": [
+                "What you sell"
+              ]
+            },
+            {
+              "id": "target-market",
+              "label": "Target market",
+              "text": "[Who buys it]",
+              "editable": true,
+              "placeholders": [
+                "Who buys it"
+              ]
+            },
+            {
+              "id": "competitive-advantage",
+              "label": "Competitive advantage",
+              "text": "[Why you'll win]",
+              "editable": true,
+              "placeholders": [
+                "Why you'll win"
+              ]
+            },
+            {
+              "id": "management-team",
+              "label": "Management team",
+              "text": "[Who's running it and why they're qualified]",
+              "editable": true,
+              "placeholders": [
+                "Who's running it and why they're qualified"
+              ]
+            },
+            {
+              "id": "financial-highlights",
+              "label": "Financial highlights",
+              "text": "[Projected revenue, profit, and break-even point for Years 1–3]",
+              "editable": true,
+              "placeholders": [
+                "Projected revenue, profit, and break-even point for Years 1–3"
+              ]
+            },
+            {
+              "id": "funding-request",
+              "label": "Funding request",
+              "text": "[Amount needed, how it will be used, and the type of funding (loan, equity, grant)]",
+              "editable": true,
+              "placeholders": [
+                "Amount needed, how it will be used, and the type of funding (loan, equity, grant)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "company-description",
+      "number": "3.2",
+      "title": "Company Description",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "company-description.1",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "legal-name-and-trade-name",
+              "label": "Legal name and trade name",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "legal-structure",
+              "label": "Legal structure",
+              "text": "[Sole proprietorship / partnership / corporation / LLC / co-op]",
+              "editable": true,
+              "placeholders": [
+                "Sole proprietorship / partnership / corporation / LLC / co-op"
+              ]
+            },
+            {
+              "id": "location",
+              "label": "Location",
+              "text": "[Address or service area; home-based, retail, online]",
+              "editable": true,
+              "placeholders": [
+                "Address or service area; home-based, retail, online"
+              ]
+            },
+            {
+              "id": "date-founded-planned-launch-date",
+              "label": "Date founded / planned launch date",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "ownership",
+              "label": "Ownership",
+              "text": "[Owners and percentage held]",
+              "editable": true,
+              "placeholders": [
+                "Owners and percentage held"
+              ]
+            },
+            {
+              "id": "mission-statement",
+              "label": "Mission statement",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "vision-statement",
+              "label": "Vision statement",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "core-values",
+              "label": "Core values",
+              "text": "[3–5 values]",
+              "editable": true,
+              "placeholders": [
+                "3–5 values"
+              ]
+            },
+            {
+              "id": "company-history-if-existing-business",
+              "label": "Company history (if existing business)",
+              "text": "[Milestones so far]",
+              "editable": true,
+              "placeholders": [
+                "Milestones so far"
+              ]
+            },
+            {
+              "id": "stage",
+              "label": "Stage",
+              "text": "[Idea / pre-launch / early operations / growth / expansion]",
+              "editable": true,
+              "placeholders": [
+                "Idea / pre-launch / early operations / growth / expansion"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "market-analysis",
+      "number": "3.3",
+      "title": "Market Analysis",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "market-analysis.1",
+          "type": "heading",
+          "text": "Industry Overview"
+        },
+        {
+          "id": "market-analysis.2",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "industry-size-and-growth-rate",
+              "label": "Industry size and growth rate",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "key-trends-affecting-the-industry",
+              "label": "Key trends affecting the industry",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "regulations-or-barriers-to-entry",
+              "label": "Regulations or barriers to entry",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "id": "market-analysis.3",
+          "type": "heading",
+          "text": "Target Market"
+        },
+        {
+          "id": "market-analysis.4",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "primary-customer-segment",
+              "label": "Primary customer segment",
+              "text": "[Demographics, geography, behaviours, needs]",
+              "editable": true,
+              "placeholders": [
+                "Demographics, geography, behaviours, needs"
+              ]
+            },
+            {
+              "id": "secondary-segments",
+              "label": "Secondary segment(s)",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "market-size",
+              "label": "Market size",
+              "text": "",
+              "editable": false,
+              "children": [
+                {
+                  "id": "total-addressable-market-tam",
+                  "label": "Total Addressable Market (TAM)",
+                  "text": "[Everyone who could possibly buy]",
+                  "editable": true,
+                  "placeholders": [
+                    "Everyone who could possibly buy"
+                  ]
+                },
+                {
+                  "id": "serviceable-available-market-sam",
+                  "label": "Serviceable Available Market (SAM)",
+                  "text": "[The part you can realistically reach]",
+                  "editable": true,
+                  "placeholders": [
+                    "The part you can realistically reach"
+                  ]
+                },
+                {
+                  "id": "serviceable-obtainable-market-som",
+                  "label": "Serviceable Obtainable Market (SOM)",
+                  "text": "[The share you expect to capture in 1–3 years]",
+                  "editable": true,
+                  "placeholders": [
+                    "The share you expect to capture in 1–3 years"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "market-analysis.5",
+          "type": "heading",
+          "text": "Customer Profile (Persona)"
+        },
+        {
+          "id": "market-analysis.6",
+          "type": "table",
+          "columns": [
+            "Attribute",
+            "Description"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Name (fictional)",
+                "editable": false
+              },
+              {
+                "text": "[e.g., \"Busy Brenda\"]",
+                "editable": true,
+                "placeholders": [
+                  "e.g., \"Busy Brenda\""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Age / life stage",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Job / income",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Goals",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Pain points",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Where they spend time (online/offline)",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "What makes them buy",
+                "editable": false
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "id": "market-analysis.7",
+          "type": "heading",
+          "text": "Market Research Evidence"
+        },
+        {
+          "id": "market-analysis.8",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "item-1",
+              "text": "[Surveys, interviews, industry reports, pre-orders, pilot results. Cite your sources.]",
+              "editable": true,
+              "placeholders": [
+                "Surveys, interviews, industry reports, pre-orders, pilot results. Cite your sources."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "competitive-analysis",
+      "number": "3.4",
+      "title": "Competitive Analysis",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "competitive-analysis.1",
+          "type": "table",
+          "columns": [
+            "Factor",
+            "Your Business",
+            "Competitor A",
+            "Competitor B",
+            "Competitor C"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Price",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "Quality",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "Location / reach",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "Customer service",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "Brand reputation",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "Unique features",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ],
+            [
+              {
+                "text": "Weaknesses",
+                "editable": false
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              },
+              {
+                "text": "",
+                "editable": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "competitive-analysis.2",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "direct-competitors",
+              "label": "Direct competitors",
+              "text": "[Sell the same thing to the same customers]",
+              "editable": true,
+              "placeholders": [
+                "Sell the same thing to the same customers"
+              ]
+            },
+            {
+              "id": "indirect-competitors",
+              "label": "Indirect competitors",
+              "text": "[Solve the same problem differently]",
+              "editable": true,
+              "placeholders": [
+                "Solve the same problem differently"
+              ]
+            },
+            {
+              "id": "your-competitive-advantage",
+              "label": "Your competitive advantage",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "barriers-that-protect-you",
+              "label": "Barriers that protect you",
+              "text": "[Patents, relationships, location, expertise, brand, cost structure]",
+              "editable": true,
+              "placeholders": [
+                "Patents, relationships, location, expertise, brand, cost structure"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "competitive-analysis.3",
+          "type": "heading",
+          "text": "SWOT Analysis"
+        },
+        {
+          "id": "competitive-analysis.4",
+          "type": "table",
+          "columns": [
+            "",
+            "Helpful",
+            "Harmful"
+          ],
+          "rows": [
+            [
+              {
+                "text": "**Internal**",
+                "editable": false
+              },
+              {
+                "text": "**Strengths:** [ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "**Weaknesses:** [ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "**External**",
+                "editable": false
+              },
+              {
+                "text": "**Opportunities:** [ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "**Threats:** [ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "products-and-services",
+      "number": "3.5",
+      "title": "Products and Services",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "products-and-services.1",
+          "type": "paragraph",
+          "text": "For each product or service:",
+          "editable": false
+        },
+        {
+          "id": "products-and-services.2",
+          "type": "table",
+          "columns": [
+            "Product/Service",
+            "Description",
+            "Customer Benefit",
+            "Price",
+            "Cost to Deliver",
+            "Gross Margin"
+          ],
+          "rows": [
+            [
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]%",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]%",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "id": "products-and-services.3",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "development-stage",
+              "label": "Development stage",
+              "text": "[Concept / prototype / ready / on the market]",
+              "editable": true,
+              "placeholders": [
+                "Concept / prototype / ready / on the market"
+              ]
+            },
+            {
+              "id": "intellectual-property",
+              "label": "Intellectual property",
+              "text": "[Trademarks, patents, copyrights, trade secrets]",
+              "editable": true,
+              "placeholders": [
+                "Trademarks, patents, copyrights, trade secrets"
+              ]
+            },
+            {
+              "id": "suppliers-and-sourcing",
+              "label": "Suppliers and sourcing",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "future-products-services",
+              "label": "Future products/services",
+              "text": "[Roadmap]",
+              "editable": true,
+              "placeholders": [
+                "Roadmap"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marketing-and-sales-strategy",
+      "number": "3.6",
+      "title": "Marketing and Sales Strategy",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "marketing-and-sales-strategy.1",
+          "type": "heading",
+          "text": "Positioning statement"
+        },
+        {
+          "id": "marketing-and-sales-strategy.2",
+          "type": "quote",
+          "lines": [
+            {
+              "text": "For [target customer] who [need/problem], [business name] is a [category] that [key benefit]. Unlike [competitor/alternative], we [main difference].",
+              "editable": true,
+              "placeholders": [
+                "target customer",
+                "need/problem",
+                "business name",
+                "category",
+                "key benefit",
+                "competitor/alternative",
+                "main difference"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "marketing-and-sales-strategy.3",
+          "type": "heading",
+          "text": "The Marketing Mix (4 Ps)"
+        },
+        {
+          "id": "marketing-and-sales-strategy.4",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "product",
+              "label": "Product",
+              "text": "[What makes it appealing]",
+              "editable": true,
+              "placeholders": [
+                "What makes it appealing"
+              ]
+            },
+            {
+              "id": "price",
+              "label": "Price",
+              "text": "[Pricing strategy: premium, competitive, value, freemium, tiered]",
+              "editable": true,
+              "placeholders": [
+                "Pricing strategy: premium, competitive, value, freemium, tiered"
+              ]
+            },
+            {
+              "id": "place",
+              "label": "Place",
+              "text": "[Where and how customers buy]",
+              "editable": true,
+              "placeholders": [
+                "Where and how customers buy"
+              ]
+            },
+            {
+              "id": "promotion",
+              "label": "Promotion",
+              "text": "[How you'll create awareness]",
+              "editable": true,
+              "placeholders": [
+                "How you'll create awareness"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "marketing-and-sales-strategy.5",
+          "type": "heading",
+          "text": "Marketing Channels and Budget"
+        },
+        {
+          "id": "marketing-and-sales-strategy.6",
+          "type": "table",
+          "columns": [
+            "Channel",
+            "Tactic",
+            "Monthly Budget",
+            "Expected Result"
+          ],
+          "rows": [
+            [
+              {
+                "text": "[e.g., Instagram]",
+                "editable": true,
+                "placeholders": [
+                  "e.g., Instagram"
+                ]
+              },
+              {
+                "text": "[e.g., 3 posts/week + $200 ads]",
+                "editable": true,
+                "placeholders": [
+                  "e.g., 3 posts/week + $200 ads"
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[e.g., 50 leads]",
+                "editable": true,
+                "placeholders": [
+                  "e.g., 50 leads"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[e.g., Referrals]",
+                "editable": true,
+                "placeholders": [
+                  "e.g., Referrals"
+                ]
+              },
+              {
+                "text": "[e.g., 10% referral discount]",
+                "editable": true,
+                "placeholders": [
+                  "e.g., 10% referral discount"
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[e.g., Local events]",
+                "editable": true,
+                "placeholders": [
+                  "e.g., Local events"
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "id": "marketing-and-sales-strategy.7",
+          "type": "heading",
+          "text": "Sales Process"
+        },
+        {
+          "id": "marketing-and-sales-strategy.8",
+          "type": "list",
+          "style": "ordered",
+          "items": [
+            {
+              "id": "item-1",
+              "text": "[How leads are generated]",
+              "editable": true,
+              "placeholders": [
+                "How leads are generated"
+              ]
+            },
+            {
+              "id": "item-2",
+              "text": "[How leads are qualified]",
+              "editable": true,
+              "placeholders": [
+                "How leads are qualified"
+              ]
+            },
+            {
+              "id": "item-3",
+              "text": "[How the sale is closed]",
+              "editable": true,
+              "placeholders": [
+                "How the sale is closed"
+              ]
+            },
+            {
+              "id": "item-4",
+              "text": "[How customers are onboarded]",
+              "editable": true,
+              "placeholders": [
+                "How customers are onboarded"
+              ]
+            },
+            {
+              "id": "item-5",
+              "text": "[How you keep customers and encourage repeat purchases]",
+              "editable": true,
+              "placeholders": [
+                "How you keep customers and encourage repeat purchases"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "marketing-and-sales-strategy.9",
+          "type": "heading",
+          "text": "Key Sales Metrics"
+        },
+        {
+          "id": "marketing-and-sales-strategy.10",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "customer-acquisition-cost-cac",
+              "label": "Customer acquisition cost (CAC)",
+              "text": "$[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "customer-lifetime-value-ltv",
+              "label": "Customer lifetime value (LTV)",
+              "text": "$[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "conversion-rate",
+              "label": "Conversion rate",
+              "text": "[ ]%",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "average-order-value",
+              "label": "Average order value",
+              "text": "$[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "operations-plan",
+      "number": "3.7",
+      "title": "Operations Plan",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "operations-plan.1",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "location-and-facilities",
+              "label": "Location and facilities",
+              "text": "[Space, equipment, lease terms]",
+              "editable": true,
+              "placeholders": [
+                "Space, equipment, lease terms"
+              ]
+            },
+            {
+              "id": "production-service-delivery-process",
+              "label": "Production / service delivery process",
+              "text": "[Step-by-step how you deliver]",
+              "editable": true,
+              "placeholders": [
+                "Step-by-step how you deliver"
+              ]
+            },
+            {
+              "id": "suppliers-and-vendors",
+              "label": "Suppliers and vendors",
+              "text": "[Key partners and backup options]",
+              "editable": true,
+              "placeholders": [
+                "Key partners and backup options"
+              ]
+            },
+            {
+              "id": "technology-and-tools",
+              "label": "Technology and tools",
+              "text": "[Software, systems, equipment]",
+              "editable": true,
+              "placeholders": [
+                "Software, systems, equipment"
+              ]
+            },
+            {
+              "id": "inventory-management",
+              "label": "Inventory management",
+              "text": "[If applicable]",
+              "editable": true,
+              "placeholders": [
+                "If applicable"
+              ]
+            },
+            {
+              "id": "quality-control",
+              "label": "Quality control",
+              "text": "[How you maintain standards]",
+              "editable": true,
+              "placeholders": [
+                "How you maintain standards"
+              ]
+            },
+            {
+              "id": "legal-and-regulatory-requirements",
+              "label": "Legal and regulatory requirements",
+              "text": "[Licences, permits, insurance, health and safety, privacy]",
+              "editable": true,
+              "placeholders": [
+                "Licences, permits, insurance, health and safety, privacy"
+              ]
+            },
+            {
+              "id": "hours-of-operation",
+              "label": "Hours of operation",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "id": "operations-plan.2",
+          "type": "heading",
+          "text": "Milestones"
+        },
+        {
+          "id": "operations-plan.3",
+          "type": "table",
+          "columns": [
+            "Milestone",
+            "Target Date",
+            "Status"
+          ],
+          "rows": [
+            [
+              {
+                "text": "[Register business]",
+                "editable": true,
+                "placeholders": [
+                  "Register business"
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[Secure funding]",
+                "editable": true,
+                "placeholders": [
+                  "Secure funding"
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[Launch]",
+                "editable": true,
+                "placeholders": [
+                  "Launch"
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[First 100 customers]",
+                "editable": true,
+                "placeholders": [
+                  "First 100 customers"
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[Break even]",
+                "editable": true,
+                "placeholders": [
+                  "Break even"
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "management-and-organization",
+      "number": "3.8",
+      "title": "Management and Organization",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "management-and-organization.1",
+          "type": "heading",
+          "text": "Organizational Chart"
+        },
+        {
+          "id": "management-and-organization.2",
+          "type": "diagram",
+          "text": "[Owner / CEO]\n ├── [Operations Manager]\n │    └── [Staff]\n ├── [Sales & Marketing]\n └── [Finance / Bookkeeper (contract)]",
+          "editable": true,
+          "placeholders": [
+            "Owner / CEO",
+            "Operations Manager",
+            "Staff",
+            "Sales & Marketing",
+            "Finance / Bookkeeper (contract)"
+          ]
+        },
+        {
+          "id": "management-and-organization.3",
+          "type": "heading",
+          "text": "Key Team Members"
+        },
+        {
+          "id": "management-and-organization.4",
+          "type": "table",
+          "columns": [
+            "Name",
+            "Role",
+            "Relevant Experience",
+            "Responsibilities"
+          ],
+          "rows": [
+            [
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "id": "management-and-organization.5",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "advisors-board",
+              "label": "Advisors / board",
+              "text": "[Mentors, accountant, lawyer, industry experts]",
+              "editable": true,
+              "placeholders": [
+                "Mentors, accountant, lawyer, industry experts"
+              ]
+            },
+            {
+              "id": "hiring-plan",
+              "label": "Hiring plan",
+              "text": "[Roles to hire, when, and estimated cost]",
+              "editable": true,
+              "placeholders": [
+                "Roles to hire, when, and estimated cost"
+              ]
+            },
+            {
+              "id": "skills-gaps-and-how-youll-fill-them",
+              "label": "Skills gaps and how you'll fill them",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "financial-plan",
+      "number": "3.9",
+      "title": "Financial Plan",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "financial-plan.1",
+          "type": "note",
+          "text": "See the [Appendix](#appendix-financial-templates) for fill-in tables."
+        },
+        {
+          "id": "financial-plan.2",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "startup-costs",
+              "label": "Startup costs",
+              "text": "[Total and breakdown]",
+              "editable": true,
+              "placeholders": [
+                "Total and breakdown"
+              ]
+            },
+            {
+              "id": "sales-forecast",
+              "label": "Sales forecast",
+              "text": "[Monthly for Year 1, annually for Years 2–3]",
+              "editable": true,
+              "placeholders": [
+                "Monthly for Year 1, annually for Years 2–3"
+              ]
+            },
+            {
+              "id": "projected-income-statement-profit-and-loss",
+              "label": "Projected income statement (Profit & Loss)",
+              "text": "[3 years]",
+              "editable": true,
+              "placeholders": [
+                "3 years"
+              ]
+            },
+            {
+              "id": "projected-cash-flow-statement",
+              "label": "Projected cash flow statement",
+              "text": "[Monthly for Year 1]",
+              "editable": true,
+              "placeholders": [
+                "Monthly for Year 1"
+              ]
+            },
+            {
+              "id": "projected-balance-sheet",
+              "label": "Projected balance sheet",
+              "text": "[Year-end, 3 years]",
+              "editable": true,
+              "placeholders": [
+                "Year-end, 3 years"
+              ]
+            },
+            {
+              "id": "break-even-analysis",
+              "label": "Break-even analysis",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "key-assumptions",
+              "label": "Key assumptions",
+              "text": "[List every assumption behind your numbers]",
+              "editable": true,
+              "placeholders": [
+                "List every assumption behind your numbers"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "funding-request",
+      "number": "3.10",
+      "title": "Funding Request",
+      "condition": "if applicable",
+      "blocks": [
+        {
+          "id": "funding-request.1",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "amount-requested",
+              "label": "Amount requested",
+              "text": "$[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "type-of-funding",
+              "label": "Type of funding",
+              "text": "[Loan / equity investment / grant / convertible note]",
+              "editable": true,
+              "placeholders": [
+                "Loan / equity investment / grant / convertible note"
+              ]
+            },
+            {
+              "id": "terms-proposed",
+              "label": "Terms proposed",
+              "text": "[Interest rate, repayment period, equity offered]",
+              "editable": true,
+              "placeholders": [
+                "Interest rate, repayment period, equity offered"
+              ]
+            },
+            {
+              "id": "use-of-funds",
+              "label": "Use of funds",
+              "text": "",
+              "editable": true
+            }
+          ]
+        },
+        {
+          "id": "funding-request.2",
+          "type": "table",
+          "columns": [
+            "Use",
+            "Amount",
+            "% of Total"
+          ],
+          "rows": [
+            [
+              {
+                "text": "[Equipment]",
+                "editable": true,
+                "placeholders": [
+                  "Equipment"
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]%",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[Inventory]",
+                "editable": true,
+                "placeholders": [
+                  "Inventory"
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]%",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[Marketing]",
+                "editable": true,
+                "placeholders": [
+                  "Marketing"
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]%",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[Working capital]",
+                "editable": true,
+                "placeholders": [
+                  "Working capital"
+                ]
+              },
+              {
+                "text": "$[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]%",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "**Total**",
+                "editable": false
+              },
+              {
+                "text": "**$[ ]**",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "**100%**",
+                "editable": false
+              }
+            ]
+          ]
+        },
+        {
+          "id": "funding-request.3",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "owners-contribution",
+              "label": "Owner's contribution",
+              "text": "$[ ] ([ ]% of total)",
+              "editable": true,
+              "placeholders": [
+                "",
+                ""
+              ]
+            },
+            {
+              "id": "future-funding-needs",
+              "label": "Future funding needs",
+              "text": "[ ]",
+              "editable": true,
+              "placeholders": [
+                ""
+              ]
+            },
+            {
+              "id": "exit-strategy-for-investors",
+              "label": "Exit strategy (for investors)",
+              "text": "[Acquisition, buyback, IPO, dividends]",
+              "editable": true,
+              "placeholders": [
+                "Acquisition, buyback, IPO, dividends"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "risk-analysis",
+      "number": "3.11",
+      "title": "Risk Analysis",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "risk-analysis.1",
+          "type": "table",
+          "columns": [
+            "Risk",
+            "Likelihood (L/M/H)",
+            "Impact (L/M/H)",
+            "Mitigation Plan"
+          ],
+          "rows": [
+            [
+              {
+                "text": "[Slow customer adoption]",
+                "editable": true,
+                "placeholders": [
+                  "Slow customer adoption"
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[New competitor]",
+                "editable": true,
+                "placeholders": [
+                  "New competitor"
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[Supplier issues]",
+                "editable": true,
+                "placeholders": [
+                  "Supplier issues"
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[Cash flow shortage]",
+                "editable": true,
+                "placeholders": [
+                  "Cash flow shortage"
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ],
+            [
+              {
+                "text": "[Key person leaves]",
+                "editable": true,
+                "placeholders": [
+                  "Key person leaves"
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              },
+              {
+                "text": "[ ]",
+                "editable": true,
+                "placeholders": [
+                  ""
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "appendix",
+      "number": "3.12",
+      "title": "Appendix",
+      "condition": null,
+      "blocks": [
+        {
+          "id": "appendix.1",
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            {
+              "id": "item-1",
+              "text": "Résumés of key team members",
+              "editable": false
+            },
+            {
+              "id": "item-2",
+              "text": "Market research data and surveys",
+              "editable": false
+            },
+            {
+              "id": "item-3",
+              "text": "Letters of intent or customer testimonials",
+              "editable": false
+            },
+            {
+              "id": "item-4",
+              "text": "Product photos, mockups, or diagrams",
+              "editable": false
+            },
+            {
+              "id": "item-5",
+              "text": "Licences, permits, and legal documents",
+              "editable": false
+            },
+            {
+              "id": "item-6",
+              "text": "Leases or contracts",
+              "editable": false
+            },
+            {
+              "id": "item-7",
+              "text": "Detailed financial statements",
+              "editable": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
